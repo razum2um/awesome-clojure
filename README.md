@@ -421,6 +421,7 @@ anylysis and visualization.*
   * [clj-synapses](https://github.com/mrdimosthenis/clj-synapses)
   * [scicloj.ml](https://github.com/scicloj/scicloj.ml)
   * [vis](https://github.com/Blockether/vis): open-source coding agent written in Clojure; the model writes Python, folds its own context and runs evals on your own tasks
+  * [hive-mcp](https://github.com/hive-agi/hive-mcp): clojure native harness, extremely extensible
 
 ## Computer Vision
 
