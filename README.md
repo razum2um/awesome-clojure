@@ -294,6 +294,7 @@
 
 ## Emails
 
+  * [autotouch-clojure](https://github.com/Autotouch-AI/autotouch-clojure) - Zero-dependency Clojure 1.11+ SDK for the Autotouch AI REST API (published on Clojars)
   * [postal](https://github.com/drewr/postal)
 
 ## HTML Manipulation
