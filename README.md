@@ -509,6 +509,7 @@ anylysis and visualization.*
   * [tools.trace](https://github.com/clojure/tools.trace)
   * [debugger](https://github.com/razum2um/clj-debugger)
   * [debug-repl](https://github.com/GeorgeJahad/debug-repl)
+  * [portal](https://github.com/djblue/portal) - A Clojure tool to navigate through your data.
   * [ritz](https://github.com/pallet/ritz)
   * [redl](https://github.com/dgrnbrg/redl)
   * [limit-break](https://github.com/technomancy/limit-break)
